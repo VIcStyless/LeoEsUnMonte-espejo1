@@ -1,5 +1,5 @@
 // Service worker de "Leo es un Monte": guarda todo lo que se usa y lo sirve sin conexión.
-const CACHE = 'leo-monte-593c4a1904';
+const CACHE = 'leo-monte-5bf97242b9';
 self.addEventListener('install', e => self.skipWaiting());
 self.addEventListener('activate', e => e.waitUntil((async () => {
   for (const k of await caches.keys()) if (k !== CACHE) await caches.delete(k);
